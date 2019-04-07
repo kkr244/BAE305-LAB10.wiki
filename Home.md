@@ -2,9 +2,11 @@
 # By: Kennedy Krieg, Payton Suellentrop, Courtney Conklin
 
 # Summary 
-
+The goal of this lab was to design an Android app by using the MIT app inventor. Our goal for our app design was to produce an app that allowed for an input of daily consumed calories for each meal as well as an input for how many calories each person was supposed to consume in a day. Then, once all the calories for each meal were put in, the app would sum the calories to see how many have been consumed so far. A comparison between the amount consumed and the amount that is supposed to be consumed in one day could then be compared with our app as well. 
 # Materials 
-
+- Emulator 
+- MIT App Inventor 
+- Computer 
 # Assembly Procedure
 
 The MIT app inventor and emulator was download, installed, and setup. 
